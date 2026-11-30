@@ -6,6 +6,7 @@ print(s.title())                    # Hello Python
 
 
 s = "hello python"
+print(len(s))                       # 12
 print(s.replace("python", "world")) # hello world
 print(s.find("python"))             # 6
 print(s.count("o"))                 # 2
@@ -30,7 +31,7 @@ print("".join(s))   # HelloPythonWorld
 
 s = "Python"
 print(s.isalpha())  # True
-s = "Python123"
+s = "123"
 print(s.isdigit())  # True
 s = "Python123"
 print(s.isalnum())  # True
