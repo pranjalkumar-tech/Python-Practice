@@ -1,0 +1,10 @@
+words = ["Donkey", "Bad", "Ganda"]
+
+with open("P5.txt", "r") as file:
+    content = file.read()
+
+for word in words:
+    content = content.replace(word, ("#") * len(word))
+
+with open("P5.txt", "w") as file:
+    file.write(content)
