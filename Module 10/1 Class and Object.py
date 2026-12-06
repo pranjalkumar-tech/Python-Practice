@@ -3,11 +3,11 @@ class employee:          # class
     salary = 120000      # Attitbutes
 
 # Employee 1
-harry = employee()
+harry = employee()       # Object
 harry.name = "Harry"     # instance Attributes
 print(harry.name, harry.language, harry.salary)
 
 # Employee 2
-rohan = employee()
+rohan = employee()       # Object
 rohan.name = "Rohan"     # instance Attributes
 print(rohan.name, rohan.language, rohan.salary)

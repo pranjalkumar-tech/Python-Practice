@@ -2,7 +2,7 @@ class employee:
     language = "Python" 
     salary = 1200000
 
-    def __init__(self, name, language, salary):  # Dunder method is automatically called
+    def __init__(self, name="Unknown", language="Any", salary="Average"):  # Dunder method is automatically called
         self.name = name
         self.language = language
         self.salary = salary
@@ -11,12 +11,14 @@ class employee:
     def getinfo(self):
         print("The language is", self.language, "and the salary is", self.salary)
 
-    @staticmethod
-    def greet():
-        print("Good Morning")
-            
-harry = employee("Harry", "JavaScript", 1300000)
-print(harry.name, harry.language, harry.salary)
+unknown = employee()  # Constructor with Default Arguments
+print(unknown.name, unknown.language, unknown.salary)
+unknown.getinfo()
 
-rohan = employee("Rohan", "C++", 1400000)
+harry = employee("Harry", "JavaScript", 1300000)  # Parameterized Constructor
+print(harry.name, harry.language, harry.salary)
+harry.getinfo()
+
+rohan = employee("Rohan", "C++", 1400000)         # Parameterized Constructor
 print(rohan.name, rohan.language, rohan.salary)
+rohan.getinfo()
