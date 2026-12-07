@@ -7,11 +7,12 @@ class marks:
     def show(self):
         return self.marks      # Getter
 
-    def show1(self, marks):
-        self.marks = marks     # Setter
+    @show.setter
+    def show(self, value):
+        self.marks = value   # Setter
 
 m = marks()
 print(m.show)  # Getter
 
-m.show1 = 90
-print(m.show1)  # Setter
+m.show = 90
+print(m.show)  # Setter
