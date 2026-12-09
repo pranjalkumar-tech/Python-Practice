@@ -1,4 +1,6 @@
-def http_status(status):
+status = int(input("Enter status: "))
+
+def http_status():
     match status:
         case 200:
             return "OK"
@@ -9,4 +11,4 @@ def http_status(status):
         case _:
             return "Unknown status"
 
-print(http_status(404))
+print(http_status())
