@@ -10,11 +10,11 @@ show()
 x = 20  # Global variable
 
 def show():
-    x = 10
-    print(x)
+    x = 10  
+    print(x)  # 10
 
 show()
-print(x)
+print(x)  # 20
 
 
 # Global Keyword

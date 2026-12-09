@@ -3,5 +3,5 @@ def greet():
 
 # Executes only when demo.py is run directly
 if __name__ == "__main__":
-    print("This code runs")
+    print("This code is run")
     greet()
