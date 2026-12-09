@@ -1,0 +1,29 @@
+# Local Variable
+def show():
+    x = 10  # Local variable
+    print(x)
+
+show()
+
+
+# Global Variable
+x = 20  # Global variable
+
+def show():
+    x = 10
+    print(x)
+
+show()
+print(x)
+
+
+# Global Keyword
+x = 20  # Global variable
+
+def show():
+    global x  # Global Keyword (modify a global variable)
+    x = 10
+    print(x)
+
+show()
+print(x)  # Return acc to global keyword
