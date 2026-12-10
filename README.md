@@ -1,4 +1,4 @@
-# Python Practice 🐍
+# Python Practice 
 
 This repository contains my Python learning journey, where I learned Python from scratch by following the **CodeWithHarry Python Course**.
 
@@ -15,6 +15,6 @@ I created this repository to keep track of my learning, revise concepts, and imp
 
 ## Status
 
-✅ Python Fundamentals Completed
+Python Fundamentals Completed
 
 This was my first programming course, and I'm looking forward to learning more and building new projects.
