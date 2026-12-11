@@ -1,20 +1,33 @@
-# Python Practice 
+# Python Practice
 
-This repository contains my Python learning journey, where I learned Python from scratch by following the **CodeWithHarry Python Course**.
+My Python learning journey: chapter-wise notes, practice sets, and programs written while learning Python from scratch.
 
-It includes chapter-wise notes, practice sets, Python programs, and mini-projects that I worked on throughout the course.
+## What's Inside
 
-## Learning Resources
+| Folder | Contents |
+|---|---|
+| `Module 0` – `Module 13` | Chapter-wise notes and programs |
+| `Practice Set 1` – `13` | Exercises for each module |
 
-- **CodeWithHarry** – Learning Python concepts and fundamentals.
-- **ChatGPT** – Clearing doubts, understanding concepts, and debugging code.
+## Topics Covered
 
-## Purpose
+- Variables, data types, operators
+- Strings, lists, tuples, sets, dictionaries
+- Conditionals and loops
+- Functions and recursion
+- File handling
+- Object-oriented programming
+- Exception handling
 
-I created this repository to keep track of my learning, revise concepts, and improve my coding and problem-solving skills through practice.
+## Learning Source
+
+[CodeWithHarry Python Course](https://www.youtube.com/@CodeWithHarry) (YouTube, Hindi)
 
 ## Status
 
-Python Fundamentals Completed
+Python fundamentals completed.
 
-This was my first programming course, and I'm looking forward to learning more and building new projects.
+## Connect
+
+- LinkedIn: (https://www.linkedin.com/in/pranjal-kumar-tech/)
+- GitHub: [pranjalkumar-tech](https://github.com/pranjalkumar-tech)
